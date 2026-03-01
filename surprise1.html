@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Talha 🎂</title>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<style>
+body{
+    margin:0;
+    background: linear-gradient(45deg,#1f1c2c,#928dab);
+    text-align:center;
+    font-family:Arial;
+    color:white;
+    overflow-x:hidden;
+}
+
+.container{
+    margin-top:50px;
+}
+
+img{
+    width:250px;
+    border-radius:50%;
+    box-shadow:0 0 30px gold;
+    animation: zoom 2s ease-in-out;
+}
+
+@keyframes zoom{
+    from{transform:scale(0);}
+    to{transform:scale(1);}
+}
+
+h1{
+    font-size:50px;
+    color:gold;
+    margin-top:20px;
+}
+
+p{
+    font-size:22px;
+    width:70%;
+    margin:auto;
+    margin-top:20px;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    background:gold;
+    color:black;
+}
+
+.funny{
+    color:#ffeb3b;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <img src="talha.jpeg" alt="Talha">
+    <h1>Happy Birthday Talha Rasheed 😎🔥</h1>
+    <p id="message"></p>
+    <button onclick="celebrate()">Make It Rain 🎊</button>
+</div>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+let text = "Breaking News 📰: Talha Rasheed has officially leveled up! 🎮\n\n"+
+"More age ✔️\nMore swag ✔️\nStill single? We don't talk about that 😂\n\n"+
+"You are not getting older bro...\nYou are just becoming a premium version 😎🔥";
+
+let i = 0;
+
+function typeWriter(){
+    if(i < text.length){
+        document.getElementById("message").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter,40);
+    }
+}
+
+typeWriter();
+
+window.onload = function(){
+    document.getElementById("bgMusic").play();
+}
+
+function celebrate(){
+    confetti({
+        particleCount:300,
+        spread:150,
+        origin:{y:0.6}
+    });
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Wait For It...</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    font-family:Arial;
+    text-align:center;
+    color:white;
+}
+
+h1{
+    font-size:40px;
+    animation: bounce 2s infinite;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 40px;
+    font-size:20px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    background:white;
+    color:#ff4081;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>Something Legendary Happened Today 👀</h1>
+<h2>Are You Ready?</h2>
+
+<button onclick="openSurprise()">Reveal Now 🎉</button>
+
+<script>
+function openSurprise(){
+    window.location.href="surprise1.html";
+}
+</script>
+
+</body>
+</html>
